@@ -1,0 +1,9 @@
+.DS_Store
+# Wochendaten enthalten Namen und gehören nicht ins öffentliche Repo
+*.docx
+*.pdf
+*.jpg
+*.jpeg
+*.png
+KW*.md
+KW*.json
